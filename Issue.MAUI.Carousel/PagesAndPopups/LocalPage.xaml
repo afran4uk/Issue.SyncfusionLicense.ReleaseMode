@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:carousel="clr-namespace:Issue.MAUI.Carousel"
+             xmlns:carousel1="clr-namespace:Issue.MAUI.Carousel.Carousel"
+             xmlns:viewModels="clr-namespace:Issue.MAUI.Carousel.ViewModels"
+             x:Class="Issue.MAUI.Carousel.PagesAndPopups.LocalPage"
+             Title="LocalPage"
+             x:DataType="viewModels:LocalPageViewModel">
+
+    <Grid RowDefinitions="Auto,*"
+          Padding="0,0,0,20">
+        <ScrollView Grid.Row="0">
+
+            <VerticalStackLayout>
+                <Label Text="Issue Carousel View"
+                       Style="{StaticResource Headline}"
+                       SemanticProperties.HeadingLevel="Level1" />
+
+                <carousel1:MyCarouselView
+                    Margin="0,0,0,10"
+                    ItemsSource="{Binding BindingObject.Items}" />
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+    </Grid>
+</ContentPage>

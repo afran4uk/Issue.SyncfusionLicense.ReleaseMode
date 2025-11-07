@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<TabbedPage
+    x:Class="Issue.MAUI.Carousel.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Issue.MAUI.Carousel"
+    xmlns:pagesAndPopups="clr-namespace:Issue.MAUI.Carousel.PagesAndPopups"
+    Title="Issue.MAUI.Carousel">
+
+    <NavigationPage IconImageSource="search_active.png">
+        <x:Arguments>
+            <pagesAndPopups:MainPage />
+        </x:Arguments>
+    </NavigationPage>
+
+</TabbedPage>
